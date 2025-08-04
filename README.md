@@ -1,6 +1,16 @@
-# Sistema de Detecção de Fraude Bancária com IA
+# Sistema de Detecção de Fraude Bancária com IA 🚀
 
-Este projeto implementa um sistema robusto de detecção de fraudes bancárias utilizando técnicas de aprendizado de máquina. O sistema é capaz de processar transações bancárias, extrair características relevantes e identificar padrões de fraude com alta precisão.
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.5.0-orange)
+![XGBoost](https://img.shields.io/badge/XGBoost-2.0.3-green)
+![Flask](https://img.shields.io/badge/Flask-3.0.3-red)
+![Pandas](https://img.shields.io/badge/Pandas-2.2.2-purple)
+![NumPy](https://img.shields.io/badge/NumPy-1.26.4-yellow)
+![License](https://img.shields.io/badge/License-MIT-brightgreen)
+
+##  Visão Geral do Projeto
+
+Este projeto implementa um sistema de ponta a ponta para detecção de fraudes bancárias utilizando Inteligência Artificial. O sistema é capaz de gerar dados sintéticos, pré-processar e extrair características relevantes, treinar um modelo de Machine Learning e expor uma API para previsões em tempo real.
 
 ## Estrutura do Projeto
 
